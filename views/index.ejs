@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Portfolio</title>
+    <link rel="stylesheet" href="main.css">
+    
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <nav class="navbar">
+        <div class="logo">PORTFOLIO</div>
+        <ul class="nav-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+
+    <header id="home" class="hero">
+        <div class="hero-content">
+            <h1>Hi, I'm <span class="highlight">Priyanshu kumawat</span></h1>
+            <p>A student and Full-Stack Developer specializing in clean code and functional design.</p>
+            <a href="#projects" class="btn">View My Work</a>
+        </div>
+    </header>
+
+    <section id="about" class="container">
+        <h2>About Me</h2>
+        <p>I am second year student and asspiring backend Developer. My current focus is mastering Spring Boot and backend architecture.</p>
+    </section>
+
+    <section id="projects" class="container">
+        <h2>Projects</h2>
+        <div class="project-grid">
+            <div class="card">
+                <h3>Banking management System</h3>
+                <p>Developed a Banking Management System using Node.js (Express) and C++, integrating backend APIs with DSA-based business logic. Implemented secure authentication with bcrypt password hashing and core banking features such as account creation, deposits, withdrawals, transaction history, and account deletion. Used Hash Maps for fast account lookup, Linked Lists for transaction history management, and Stacks for undo functionality. Added advanced search capabilities including exact account search, fuzzy name matching using the Levenshtein Distance Algorithm, and balance-based filtering/sorting. Managed data persistence through file handling in C++ and integrated C++ executables with the Node.js backend for optimized performance.</p>
+                <a href="https://banking-management-system-2zq7.onrender.com/" class="link">Live Demo →</a>
+                <a href="https://github.com/PRIYANSHUKUMAWAT1906/Banking_Management_System" class="link">Github Repo →</a>
+            </div>
+            <div class="card">
+                <h3>Full authnetication Project</h3>
+                <p>Developed a Full Authentication Web Application using Node.js, Express.js, MongoDB, and Vanilla JavaScript with secure JWT-based authentication. Implemented user signup, login, logout, protected dashboard access, and profile management features. Secured user credentials using bcrypt password hashing and handled authentication through JWT tokens with expiration control. Designed RESTful APIs for authentication and user profile access while integrating MongoDB with Mongoose for database management. Built a responsive frontend using HTML, CSS, and JavaScript, enabling seamless user interaction. Applied middleware-based route protection and structured the project with modular backend architecture for scalability and maintainability.</p>
+                <a href="https://github.com/PRIYANSHUKUMAWAT1906/Full-Authentication-web-App-" class="link">Github Repo →</a>
+                <a href="https://full-authentication-web-app.onrender.com/" class="link">Live Demo →</a>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="container">
+        <h2>Get In Touch</h2>
+        <div class="contact-info">
+            <p><strong>Email:</strong> <a href="mailto:er.priyanshu1906@gmail.com" class="link">er.priyanshu1906@gmail.com</a></p>
+            <p><strong>Phone:</strong> <a href="tel:+918949275054" class="link">+91 8949275054</a></p>
+        </div>
+
+        <form action="/send-email" method="POST" class="contact-form">
+            <input type="text" name="name" placeholder="Your Name" required>
+            <input type="email" name="email" placeholder="Your Email" required>
+            <input type="text" name="Point" placeholder="Subject" required>
+            <textarea name="message" rows="5" placeholder="Your Message" required></textarea>
+            <button type="submit" class="btn">Send Message</button>
+        </form>
+    </section>
+
+    <footer>
+        <div class="socials">
+            <a href="#">LinkedIn</a> | <a href="https://github.com/PRIYANSHUKUMAWAT1906">GitHub</a>
+        </div>
+        <p>&copy;Built by priyanshu kumawat</p>
+    </footer>
+
+</body>
+</html>
