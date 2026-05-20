@@ -7,7 +7,7 @@ const app = express(); // <--- THIS DEFINES THE "APP"
 // 2. Setup Middlewares
 app.set('view engine', 'ejs');
 app.use(express.urlencoded({ extended: true }));
-app.use(express.static('public'));
+app.use(express.static('Public'));
 
 // 3. Define Routes
 app.get('/', (req, res) => {
